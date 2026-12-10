@@ -44,11 +44,11 @@ In meiner Freizeit baue ich kleine Werkzeuge für den Alltag. Dazu gehören Web-
 Automatisch aktualisiert aus [philipp-gabriel.com/blog](https://philipp-gabriel.com/blog/):
 
 <!-- BLOG-POST-LIST:START -->
+- [Man wählt keine Faschisten: Warum Demokratien Demokraten brauchen](https://philipp-gabriel.com/blog/man-waehlt-keine-faschisten-demokratien-brauchen-demokraten/)
 - [Bot Yourself: Europas fehlende Antwort auf KI-Scraper und Bot-Traffic](https://philipp-gabriel.com/blog/europa-ki-scraper-antwort/)
 - [Digitale Souveränität und KI – Wenn der Präsident den Stecker zieht](https://philipp-gabriel.com/blog/digitale-souveraenitaet-ki-stecker/)
 - [Wie Cloudflare das Web neu schreibt – und was das für Sie bedeutet](https://philipp-gabriel.com/blog/wie-cloudflare-das-web-neu-schreibt/)
 - [Cloudflare statt EU-Cloud: Das teure Versagen der digitalen Souveränität](https://philipp-gabriel.com/blog/cloudflare-statt-eu-cloud/)
-- [Wie öffentliche APIs dem Gemeinwohl dienen: KVB-Daten und Ehrenfeld Kunstroute](https://philipp-gabriel.com/blog/oeffentliche-apis-gemeinwohl-kvb-ehrenfeld-kunstroute/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Kontakt
